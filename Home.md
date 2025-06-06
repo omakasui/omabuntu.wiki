@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/Kasui92/omarell/refs/heads/main/applications/icons/Omarell.png" alt="Omarell Logo">
 </p>
 
-<h1 align="center">Omarell</h1>
-
 
 ## What is Omarell?
 
