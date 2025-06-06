@@ -1,5 +1,3 @@
-# Applications
-
 Omarell comes with a curated selection of applications for development, productivity, and entertainment. All applications can be installed selectively during setup or added later using the `omakub` command.
 
 ## Categories
