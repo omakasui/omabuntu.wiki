@@ -17,7 +17,7 @@ Omarell comes with a carefully crafted set of keyboard shortcuts designed to boo
 
 | Shortcut              | Action                | Description                          |
 | --------------------- | --------------------- | ------------------------------------ |
-| `Super + Space`       | Type app to launch    | Quick application launcher           |
+| `Super + Space`       | Type app to launch    | Quick application launcher (`wofi`)  |
 | `Super + A`           | See all apps          | View all installed applications      |
 | `Super + W`           | Close app             | Close the current application        |
 | `Super + 1-6`         | Jump to workspace     | Switch to workspace 1 - 6            |
