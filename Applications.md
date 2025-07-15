@@ -4,7 +4,6 @@ Omarell comes with a curated selection of applications for development, producti
 
 - [Browsers](#browsers)
 - [Development Tools](#development-tools)
-- [Programming Languages](#programming-languages)
 - [Productivity](#productivity)
 - [Media & Graphics](#media--graphics)
 - [Communication](#communication)
