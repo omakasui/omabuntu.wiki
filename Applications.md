@@ -1,4 +1,4 @@
-Omarell comes with a curated selection of applications for development, productivity, and entertainment. All applications can be installed selectively during setup or added later using the `omakub` command.
+Omarell comes with a curated selection of applications for development, productivity, and entertainment. All applications can be installed selectively during setup or added later using the `omarell` command.
 
 ## Categories
 
@@ -108,7 +108,7 @@ Utility for installing newer Linux kernels with easy kernel management and Ubunt
 All applications can be installed through the interactive menu:
 
 ```bash
-omakub
+omarell
 ```
 
 Select "Install" and choose the applications you want to add to your system.
