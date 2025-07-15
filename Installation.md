@@ -12,14 +12,13 @@ This guide will walk you through installing Omarell on your Ubuntu system.
 To install Omarell, simply run the following command in your terminal:
 
 ```bash
-eval "$(wget -qO- https://raw.githubusercontent.com/Kasui92/omarell/main/boot.sh)"
+wget -qO- https://omakasui.lucapattocchio.dev/omarell | bash
 ```
 
 For contributors and brave users who want to experiment with the latest features:
 
 ```bash
-OMARELL_REF=dev
-eval "$(wget -qO- https://raw.githubusercontent.com/Kasui92/omarell/main/boot.sh)"
+wget -qO- https://omakasui.lucapattocchio.dev/omarell-dev | bash
 ```
 
 ⚠️ **Warning**: The development version may contain unstable features and bugs.
@@ -31,7 +30,7 @@ eval "$(wget -qO- https://raw.githubusercontent.com/Kasui92/omarell/main/boot.sh
 If installation fails, retry with:
 
 ```bash
-source ~/.local/share/omakub/install.sh
+source ~/.local/share/omarell/install.sh
 ```
 
 ### Permission Issues
