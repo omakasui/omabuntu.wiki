@@ -93,10 +93,6 @@ Screenshot tool with annotation featuring built-in annotation tools and multiple
 
 Modern terminal emulator with GPU acceleration and cross-platform configurability. [Learn more](https://alacritty.org/)
 
-### Zellij
-
-Terminal workspace manager with multiple panes, tabs, session management, and collaboration features. [Learn more](https://zellij.dev/)
-
 ### Mainline Kernels
 
 Utility for installing newer Linux kernels with easy kernel management and Ubuntu updates. [Learn more](https://github.com/bkw777/mainline)
@@ -108,7 +104,7 @@ Utility for installing newer Linux kernels with easy kernel management and Ubunt
 All applications can be installed through the interactive menu:
 
 ```bash
-omarell
+omarell-menu
 ```
 
 Select "Install" and choose the applications you want to add to your system.

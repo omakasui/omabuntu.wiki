@@ -2,13 +2,11 @@
   <img src="https://raw.githubusercontent.com/Kasui92/omarell/refs/heads/main/applications/icons/Omarell.png" alt="Omarell Logo">
 </p>
 
-
 ## What is Omarell?
 
-Omarell is a customized fork of [Omakub](https://omakub.org) that offers additional personalizations for an even more refined Linux experience. The name "Omarell" is derived from the Italian term "umarell" (often spelled "omarell" in some dialects), which refers to retired elderly men who stand watching construction sites, often with their hands clasped behind their backs, offering unsolicited advice to workers.
+Omarell is a personalized fork of [Omakub](https://omakub.org), the one-liner tool that turns a fresh Ubuntu install into a modern development environment. It builds on Omakub with targeted tweaks for a more streamlined and opinionated Linux setup.
 
-In the spirit of its namesake, Omarell takes the base Omakub system—which transforms a fresh Ubuntu installation into a fully-configured, modern development environment with a single command—and adds its own improvements and extra customizations.
-
+The name comes from umarell, the Italian archetype of a retiree watching construction sites with a critical eye. Likewise, Omarell keeps tabs on the evolving [Omarchy project](https://omarchy.org), selectively adopting useful changes while staying grounded on a stable, proven base.
 
 ## Quick Links
 

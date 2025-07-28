@@ -1,4 +1,3 @@
-
 This guide will walk you through installing Omarell on your Ubuntu system.
 
 ## Prerequisites
@@ -12,13 +11,13 @@ This guide will walk you through installing Omarell on your Ubuntu system.
 To install Omarell, simply run the following command in your terminal:
 
 ```bash
-wget -qO- https://omakasui.lucapattocchio.dev/omarell | bash
+wget -qO- https://omakasui.org/omarell | bash
 ```
 
 For contributors and brave users who want to experiment with the latest features:
 
 ```bash
-wget -qO- https://omakasui.lucapattocchio.dev/omarell-dev | bash
+wget -qO- https://omakasui.org/omarell-dev | bash
 ```
 
 ⚠️ **Warning**: The development version may contain unstable features and bugs.
