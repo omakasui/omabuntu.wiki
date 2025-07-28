@@ -13,24 +13,10 @@ The name comes from umarell, the Italian archetype of a retiree watching constru
 - **[Installation](Installation)** - Get started with Omarell
 - **[Applications](Applications)** - Browse all available applications
 - **[Hotkeys](Hotkeys)** - Learn the keyboard shortcuts
+- **[Shell Functions](Shell-Functions)** - Learn the shell functions
 
 ## Documentation
 
 For complete documentation of the core features inherited from Omakub, visit the [official Omakub manual](https://manual.omakub.org).
 
 For Omarell-specific features and customizations, continue exploring this wiki.
-
-## Getting Help
-
-- Check the [Installation](Installation) page for setup issues
-- Browse the [Applications](Applications) page to discover available software
-- Learn the [Hotkeys](Hotkeys) to boost your productivity
-- Refer to the [Omakub manual](https://manual.omakub.org) for underlying system documentation
-
-## Contributing
-
-Omarell is open source and welcomes contributions. Visit the main repository for contribution guidelines and development information.
-
-## License
-
-Omarell is released under the [MIT License](https://opensource.org/licenses/MIT), like the original Omakub project.
